@@ -1,0 +1,48 @@
+name: Bug report
+description: Report a problem with NewTab for LinkedIn
+labels: [bug]
+body:
+  - type: input
+    id: extension_version
+    attributes:
+      label: Extension version
+      description: Find this at chrome://extensions with Developer mode on.
+      placeholder: "0.0.5"
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser / Chrome version
+      placeholder: "Chrome 128 on macOS 15"
+    validations:
+      required: true
+  - type: input
+    id: linkedin_url
+    attributes:
+      label: LinkedIn URL where it happened
+      placeholder: "https://www.linkedin.com/feed/update/..."
+    validations:
+      required: false
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+        3. See error
+    validations:
+      required: true
