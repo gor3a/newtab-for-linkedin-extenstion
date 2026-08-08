@@ -7,7 +7,7 @@ body:
     attributes:
       label: Extension version
       description: Find this at chrome://extensions with Developer mode on.
-      placeholder: "0.0.5"
+      placeholder: "0.0.6"
     validations:
       required: true
   - type: input
